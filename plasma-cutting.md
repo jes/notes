@@ -2,8 +2,8 @@
 
 Preferred settings, pierce delay and feed rate:
 
- * **1mm steel:** P0.25 F4000
- * **2mm steel:** P0.5 F1000
+ * **1mm steel:** P0.5 F4000
+ * **2mm steel:** P0.75 F1000
  * **3mm steel:** P1.5 F500
 
 I suggest lead-in of 5mm and lead-out of 1mm. Excessively long
