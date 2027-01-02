@@ -6,18 +6,19 @@ Preferred settings, pierce delay and feed rate:
  * **2mm steel:** P0.75 F1000 *(before changes to machine)*
  * **3mm steel:** P1.5 F500 *(before changes to machine)*
  * **4mm steel:** P?? F650 with 1mm standoff
+ * **5mm steel:** P1.5 F650 with 1mm standoff, 3mm pierce
 
 I suggest lead-in of 5mm and lead-out of 1mm. Excessively long
 lead-out can cause the arc to stretch and damage the nozzle.
 
-Pierce delay is on top of a 0.1 second delay for switching off pilot
+Pierce delay is on top of a 0.25 second delay for switching off pilot
 arc.
 
 Torch-on code:
 
     M65 P0
     M3 S1
-    G4 P0.1
+    G4 P0.25
     M64 P0
 
 "M65 P0" enables the pilot arc circuit and "M64 P0" disables it
